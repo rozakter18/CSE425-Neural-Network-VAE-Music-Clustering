@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+scipy
+librosa
+soundfile
+sentence-transformers
+torch
+torch-directml; sys_platform == 'win32'
+umap-learn
+matplotlib
+seaborn
+tqdm

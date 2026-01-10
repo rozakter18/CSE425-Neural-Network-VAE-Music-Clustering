@@ -1,0 +1,22 @@
+.venv/
+data/audio/
+data/lyrics/
+data/features_cache.npz
+data/metadata.csv
+results/latent_visualization/*.png
+results/clustering_metrics.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt

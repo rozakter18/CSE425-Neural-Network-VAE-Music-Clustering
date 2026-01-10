@@ -1,0 +1,1255 @@
+TrackID,Lyric_ID,RawGenre,RawLanguage,LyricsExists,sample_rate,Duration,Duration_sec,PrimaryGenre,audio_path,lyrics_path,lyrics_raw,empty,lyrics_clean,word_count,GenreFiltered,sentiment,genre_id
+Track0001,Track0001,"Jazz,Vocal Jazz,Traditional Pop,Early Pop/Rock,Pop/Rock,Vocal,Vocal Pop",English,True,32000,30s,30.0,Jazz,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0001.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0001.txt,"I see trees of green, red roses too
+I see them bloom for me and you
+And I think to myself what a wonderful world.
+
+I see skies of blue and clouds of white
+The bright blessed day, the dark sacred night
+And I think to myself what a wonderful world.
+
+The colors of the rainbow so pretty in the sky
+Are also on the faces of people going by
+I see friends shaking hands saying how do you do
+They're really saying I love you.
+
+I hear babies crying, I watch them grow
+They'll learn much more than I'll never know
+And I think to myself what a wonderful world
+Yes I think to myself what a wonderful world.
+",0,i see trees of green red roses too i see them bloom for me and you and i think to myself what a wonderful world i see skies of blue and clouds of white the bright blessed day the dark sacred night and i think to myself what a wonderful world the colors of the rainbow so pretty in the sky are also on the faces of people going by i see friends shaking hands saying how do you do they re really saying i love you i hear babies crying i watch them grow they ll learn much more than i ll never know and i think to myself what a wonderful world yes i think to myself what a wonderful world,123,Jazz,0.9863,106
+Track0002,Track0002,Pop/Rock,English,True,32000,30s,30.0,Pop/Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0002.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0002.txt,"Soon the pines will be falling everywhere
+Village children fight each other for a share
+And the six-o-nine goes roaring down the creek
+Pastor Lee prepares his sermon for next week
+
+I saw grandma yesterday down at the store
+Well she's really lookin' fine for eighty four
+And she asked me if sometime I'd fix her barn
+Poor old girl she needs a man down on the farm
+
+And it's good old country comfort in my bones
+Just the sweetest sound my ears have ever known
+Just an old-fashioned feeling in my bones
+Country comfort's in a truck that's going home
+
+Down at the well they've got a new machine
+The foreman says it cuts man-power by fifteen
+Yeah but that ain't natural, old man Clay would say
+Cause' he's a horse-drawn man until his dying day
+
+Now the old fat goose is flying cross the sticks
+The hedgehog's done in clay between the bricks
+And the rocking chair's creaking on the porch
+Across the valley moves the herdsman with his torch
+",0,soon the pines will be falling everywhere village children fight each other for a share and the six o nine goes roaring down the creek pastor lee prepares his sermon for next week i saw grandma yesterday down at the store well she s really lookin fine for eighty four and she asked me if sometime i d fix her barn poor old girl she needs a man down on the farm and it s good old country comfort in my bones just the sweetest sound my ears have ever known just an old fashioned feeling in my bones country comfort s in a truck that s going home down at the well they ve got a new machine the foreman says it cuts man power by fifteen yeah but that ain t natural old man clay would say cause he s a horse drawn man until his dying day now the old fat goose is flying cross the sticks the hedgehog s done in clay between the bricks and the rocking chair s creaking on the porch across the valley moves the herdsman with his torch,187,Pop/Rock,0.7929,122
+Track0003,Track0003,"Soul,Pop-Soul,Smooth Soul,R&B",English,True,32000,30s,30.0,Soul,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0003.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0003.txt,"Lately I have had the strangest feeling
+With no vivid reason here to find
+Yet the thought of losing you has been hanging
+Round my mind
+Far more frequently you're wearing perfume
+With you say, no special place to go
+But when I ask, 'Will you be coming back soon?'
+You don't know, never know
+
+Well, I'm a man of many wishes
+I hope my premonition misses
+But what I really feel
+My eyes won't let me hide
+'Cause they always start to cry
+'Cause this time could mean goodbye
+
+Lately I've been staring in the mirror
+Very slowly picking me apart
+Trying to tell myself I had no reason
+With your heart
+Just the other night while you were sleeping
+I vaguely heard you whisper someone's name
+But, when I ask you of the thoughts you're keeping
+You just say, 'Nothing's changed'
+
+Well, I'm a man of many wishes
+I hope my premonition misses
+But what I really feel
+My eyes won't let me hide
+'Cause they always start to cry
+'Cause this time could mean goodbye, goodbye
+
+Oh, I'm a man of many wishes
+I hope my premonition misses
+But what I really feel
+My eyes won't let me hide
+'Cause they always start to cry
+'Cause this time could mean goodbye
+",0,lately i have had the strangest feeling with no vivid reason here to find yet the thought of losing you has been hanging round my mind far more frequently you re wearing perfume with you say no special place to go but when i ask will you be coming back soon you don t know never know well i m a man of many wishes i hope my premonition misses but what i really feel my eyes won t let me hide cause they always start to cry cause this time could mean goodbye lately i ve been staring in the mirror very slowly picking me apart trying to tell myself i had no reason with your heart just the other night while you were sleeping i vaguely heard you whisper someone s name but when i ask you of the thoughts you re keeping you just say nothing s changed well i m a man of many wishes i hope my premonition misses but what i really feel my eyes won t let me hide cause they always start to cry cause this time could mean goodbye goodbye oh i m a man of many wishes i hope my premonition misses but what i really feel my eyes won t let me hide cause they always start to cry cause this time could mean goodbye,226,Other,0.3834,145
+Track0004,Track0004,"Outlaw Country,Country",English,True,32000,30s,30.0,Outlaw Country,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0004.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0004.txt,"Hear that lonesome whippoorwill?
+He sounds too blue to fly.
+The midnight train is whining low: 
+I'm so lonesome I could cry.
+
+I've never seen a night so long,
+When time goes crawling by.
+The moon just went behind a cloud,
+To hide its face and cry.
+
+Did you ever see a Robin weep,
+When leaves begin to die?
+That means he's lost his will to live.
+I'm so lonesome I could cry.
+
+The silence of a falling star, 
+Lights up a purple sky.
+And as I wonder where you are,
+I'm so lonesome I could cry.
+I'm so lonesome I could cry.
+",0,hear that lonesome whippoorwill he sounds too blue to fly the midnight train is whining low i m so lonesome i could cry i ve never seen a night so long when time goes crawling by the moon just went behind a cloud to hide its face and cry did you ever see a robin weep when leaves begin to die that means he s lost his will to live i m so lonesome i could cry the silence of a falling star lights up a purple sky and as i wonder where you are i m so lonesome i could cry i m so lonesome i could cry,109,Other,-0.9915,116
+Track0005,Track0005,"Dance-Rock,R&B,Contemporary Pop/Rock,Contemporary R&B",English,True,32000,30s,30.0,Dance-Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0005.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0005.txt,"Here we are folks
+The dream we all dream off
+Boy versus girl in the World Series of love
+Tell me, have U got the look?
+
+U walked in, I woke up
+I never seen a pretty girl
+Look so tough, baby
+
+U got that look
+Color U peach and black
+Color me takin' aback
+Crucial, I think I wantcha
+
+You've got the look, you've got the hook
+U sho'nuf do be cookin' in my book
+Your face is jammin'
+Your body's heck-a-slammin'
+If love is good, let's get 2 rammin'
+U got the look, U got the look
+
+Look here
+U got the look (U got the look)
+U must'a took (U must'a took)
+A whole hour just 2 make up your face, baby
+Closin' time, ugly lights, everybody's inspected (everybody's inspected)
+But U are a natural beauty unaffected (unaffected)
+Did I say an hour?
+My face is red, I stand corrected (I stand corrected)
+
+You've got the look, you've got the hook
+U sho'nuf do be cookin' in my book
+Your face is jammin'
+Your body's heck-a-slammin'
+If love is good, let's get 2 rammin'
+U got the look, U got the look
+
+(there's no girl to do)
+Well here we are, ladies and gentlemen
+The dream we all dream of (oh, please!)
+Boy versus girl in the world series of love
+
+Slammin'
+
+U walked in (I walked in)
+I woke up (U woke up)
+I never seen a pretty girl look so tough' baby (baby)
+U got that look, yes U do (yes U do)
+Color U peach and black
+Color me takin' aback, baby
+Crucial, I think I wantcha
+
+You've got the look, you've got the hook
+U sho'nuf do be cookin' in my book
+Your face is jammin'
+Your body's heck-a-slammin'
+If your love is good, let's get 2 rammin' (now)
+U got the look, U got the look
+
+Here we are folks 
+The dream we all dream of
+
+U got the look
+U got the look
+U got the look
+U got the look
+",0,here we are folks the dream we all dream off boy versus girl in the world series of love tell me have u got the look u walked in i woke up i never seen a pretty girl look so tough baby u got that look color u peach and black color me takin aback crucial i think i wantcha you ve got the look you ve got the hook u sho nuf do be cookin in my book your face is jammin your body s heck a slammin if love is good let s get rammin u got the look u got the look look here u got the look u got the look u must a took u must a took a whole hour just make up your face baby closin time ugly lights everybody s inspected everybody s inspected but u are a natural beauty unaffected unaffected did i say an hour my face is red i stand corrected i stand corrected you ve got the look you ve got the hook u sho nuf do be cookin in my book your face is jammin your body s heck a slammin if love is good let s get rammin u got the look u got the look there s no girl to do well here we are ladies and gentlemen the dream we all dream of oh please boy versus girl in the world series of love slammin u walked in i walked in i woke up u woke up i never seen a pretty girl look so tough baby baby u got that look yes u do yes u do color u peach and black color me takin aback baby crucial i think i wantcha you ve got the look you ve got the hook u sho nuf do be cookin in my book your face is jammin your body s heck a slammin if your love is good let s get rammin now u got the look u got the look here we are folks the dream we all dream of u got the look u got the look u got the look u got the look,362,Other,0.9949,49
+Track0006,Track0006,"Pop/Rock,Hard Rock,Alternative/Indie Rock,Alternative Pop/Rock,Grunge",English,True,32000,30s,30.0,Pop/Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0006.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0006.txt,"One two three four five against one 
+Five five against one 
+Said one two three four five against one 
+Five five, five five, five against one 
+
+Torture from you to me 
+Abducted from the street 
+
+I'd rather be, 
+I'd rather be with, 
+I'd rather be with an animal 
+
+Why would you want to hurt me? 
+So frightened of your pain 
+
+I'd rather be, 
+I'd rather be with, 
+I'd rather be with an animal 
+I'd rather be, 
+I'd rather be with an animal 
+
+I'd rather be, 
+I'd rather be with, 
+I'd rather be with an animal 
+I'd rather be, 
+I'd rather be with, 
+I'd rather be with an animal 
+
+Said one, two, three, four, five against one 
+Five, five, five, five, five against one 
+One, two, three, four, five against one 
+Five, five, five, five, five against one
+",0,one two three four five against one five five against one said one two three four five against one five five five five five against one torture from you to me abducted from the street i d rather be i d rather be with i d rather be with an animal why would you want to hurt me so frightened of your pain i d rather be i d rather be with i d rather be with an animal i d rather be i d rather be with an animal i d rather be i d rather be with i d rather be with an animal i d rather be i d rather be with i d rather be with an animal said one two three four five against one five five five five five against one one two three four five against one five five five five five against one,151,Pop/Rock,-0.9501,122
+Track0007,Track0007,"Contemporary Pop/Rock,Pop/Rock,Early Pop/Rock,British Invasion,Merseybeat",English,True,32000,30s,30.0,Contemporary Pop/Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0007.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0007.txt,"As I write this letter
+Send my love to you
+Remember that I'll always
+Be in love with you
+
+Treasure these few words till we're together
+Keep all my love forever
+P.S. I love you
+You, you, you
+
+I'll be coming home again to you, love
+And till the day I do, love
+P.S. I love you
+You, you, you
+
+As I write this letter
+Send my love to you
+Remember that I'll always
+Be in love with you
+
+Treasure these few words till we're together
+Keep all my love forever
+P.S. I love you
+You, you, you
+
+As I write this letter (Oh)
+Send my love to you (You know I want you to)
+Remember that I'll always (Yeah)
+Be in love with you
+
+I'll be coming home again to you, love
+And till the day I do, love
+P.S. I love you
+You, you, you
+You, you, you
+I love you
+",0,as i write this letter send my love to you remember that i ll always be in love with you treasure these few words till we re together keep all my love forever p s i love you you you you i ll be coming home again to you love and till the day i do love p s i love you you you you as i write this letter send my love to you remember that i ll always be in love with you treasure these few words till we re together keep all my love forever p s i love you you you you as i write this letter oh send my love to you you know i want you to remember that i ll always yeah be in love with you i ll be coming home again to you love and till the day i do love p s i love you you you you you you you i love you,164,Other,0.9978,41
+Track0008,Track0008,"Pop/Rock,New Wave,British Punk,Punk/New Wave,Punk,Hard Rock",English,True,32000,30s,30.0,Pop/Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0008.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0008.txt,"London calling to the faraway towns
+Now that war is declared-and battle come down
+London calling to the underworld
+Come out of the cupboard, all you boys and girls
+London calling, now don't look at us
+All that phony Beatlemania has bitten the dust
+London calling, see we ain't got no swing
+'Cept for the ring of that truncheon thing
+
+The ice age is coming, the sun is zooming in
+Engines stop running and the wheat is growing thin
+A nuclear error, but I have no fear
+London is drowning-and I live by the river
+
+London calling to the imitation zone
+Forget it, brother, an' go it alone
+London calling upon the zombies of death
+Quit holding out-and draw another breath
+London calling-and I don't want to shout
+But when we were talking-I saw you nodding out
+London calling, see we ain't got no highs
+Except for that one with the yellowy eyes
+
+The ice age is coming, the sun is zooming in
+Engines stop running and the wheat is growing thin
+A nuclear error, but I have no fear
+London is drowning-and I live by the river
+
+Now get this
+London calling, yeah, I was there, too
+An' you know what they said? Well, some of it was true!
+London calling at the top of the dial
+After all this, won't you give me a smile?
+
+I never felt so much a' like...
+",0,london calling to the faraway towns now that war is declared and battle come down london calling to the underworld come out of the cupboard all you boys and girls london calling now don t look at us all that phony beatlemania has bitten the dust london calling see we ain t got no swing cept for the ring of that truncheon thing the ice age is coming the sun is zooming in engines stop running and the wheat is growing thin a nuclear error but i have no fear london is drowning and i live by the river london calling to the imitation zone forget it brother an go it alone london calling upon the zombies of death quit holding out and draw another breath london calling and i don t want to shout but when we were talking i saw you nodding out london calling see we ain t got no highs except for that one with the yellowy eyes the ice age is coming the sun is zooming in engines stop running and the wheat is growing thin a nuclear error but i have no fear london is drowning and i live by the river now get this london calling yeah i was there too an you know what they said well some of it was true london calling at the top of the dial after all this won t you give me a smile i never felt so much a like,245,Pop/Rock,-0.913,122
+Track0009,Track0009,"Electronic,Pop/Rock,R&B",English,True,44100,30s,30.0,Electronic,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0009.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0009.txt,"I'm coming down to see ya,
+I'm looking for fast and cheap,
+I'm looking for the back of the streets,
+(Yeah-ow)
+I'm gonna get experience,
+I came to see the candy man,
+To turn it up and drown,
+
+Feels just like it should,
+(Yeah-ow)
+Feels just like it should,
+(Yeah-ow)
+Feels just like it should,
+(I'm gonna get experience)
+(Yeah-ow)
+Feels just like it should,
+Turn it up and drown,
+
+I'm going on a laser beam,
+to shoot some Cherries down,
+I pick a little free agent,
+I got myself a fine wide smile,
+so baby for the first time,
+I need a little sugar 'n' spice,
+(Yeah-ow)
+I wanna see the city lights,
+I'm gonna find a number,
+
+Feels just like it should,
+(Yeah-ow)
+Feels just like it should,
+(Yeah-ow)
+Feels just like it should,
+(Yeah-ow)
+Feels just like it should,
+I'm looking for fast and cheap,
+Feels just like it should,
+I'm looking for the back of the streets,
+(Yeah-ow)
+Feels just like it should,
+I'm gonna get experience,
+(Yeah-ow)
+Feels just like it should,
+I'm here to see the candy man,
+(Yeah-ow)
+Feels just like it should,
+
+Sugar-spice, I'm on the phone,
+I'm outside,
+In a mean little street from the back town,
+I want you,
+I'm gonna lick you up and down,
+Feels good,
+She said it would feel that good,
+and it does,
+
+(Yeah-ow)
+(Yeah-ow)
+and it feels, it feels, it feels,
+and it feels, it feels, it feels,
+and it feels, it feels, it feels,
+just like you,
+just like you said it would,
+(Yeah-ow)
+
+Feels just like it should,
+(Yeah-ow)
+Feels just like it should,
+I'm coming down tonight to taste y'all,
+Sugar-spice, I want you, a sexy girl,
+slips in, it feels good,
+(I love it when you tell me)
+Feels just like it should 
+",0,i m coming down to see ya i m looking for fast and cheap i m looking for the back of the streets yeah ow i m gonna get experience i came to see the candy man to turn it up and drown feels just like it should yeah ow feels just like it should yeah ow feels just like it should i m gonna get experience yeah ow feels just like it should turn it up and drown i m going on a laser beam to shoot some cherries down i pick a little free agent i got myself a fine wide smile so baby for the first time i need a little sugar n spice yeah ow i wanna see the city lights i m gonna find a number feels just like it should yeah ow feels just like it should yeah ow feels just like it should yeah ow feels just like it should i m looking for fast and cheap feels just like it should i m looking for the back of the streets yeah ow feels just like it should i m gonna get experience yeah ow feels just like it should i m here to see the candy man yeah ow feels just like it should sugar spice i m on the phone i m outside in a mean little street from the back town i want you i m gonna lick you up and down feels good she said it would feel that good and it does yeah ow yeah ow and it feels it feels it feels and it feels it feels it feels and it feels it feels it feels just like you just like you said it would yeah ow feels just like it should yeah ow feels just like it should i m coming down tonight to taste y all sugar spice i want you a sexy girl slips in it feels good i love it when you tell me feels just like it should,336,Electronic,0.9974,57
+Track0010,Track0010,"Soft Rock,Contemporary Pop/Rock,Pop/Rock",English,True,22050,30s,30.0,Soft Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0010.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0010.txt,"Don't go changing, to try and please me
+You never let me down before
+Don't imagine you're too familiar
+And I don't see you anymore
+I wouldn't leave you in times of trouble
+We never could have come this far
+I took the good times, I'll take the bad times
+I'll take you just the way you are
+
+Don't go trying some new fashion
+Don't change the color of your hair
+You always have my unspoken passion
+Although I might not seem to care
+
+I don't want clover conversation
+I never want to work that hard
+I just want someone that I can talk to
+I want you just the way you are.
+
+I need to know that you will always be
+The same old someone that I knew
+What will it take till you believe in me
+The way that I believe in you.
+
+I said I love you and that's forever
+And this I promise fromhe heart
+I could not love you any better
+I love you just the way you are.
+ 
+",0,don t go changing to try and please me you never let me down before don t imagine you re too familiar and i don t see you anymore i wouldn t leave you in times of trouble we never could have come this far i took the good times i ll take the bad times i ll take you just the way you are don t go trying some new fashion don t change the color of your hair you always have my unspoken passion although i might not seem to care i don t want clover conversation i never want to work that hard i just want someone that i can talk to i want you just the way you are i need to know that you will always be the same old someone that i knew what will it take till you believe in me the way that i believe in you i said i love you and that s forever and this i promise fromhe heart i could not love you any better i love you just the way you are,185,Other,0.9589,144
+Track0011,Track0011,"Vocal Jazz,Jazz",English,True,32000,30s,30.0,Vocal Jazz,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0011.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0011.txt,"In my solitude
+You haunt me
+With dreadful ease
+Of days gone by
+
+In my solitude
+You taunt me
+With memories
+That never die
+
+I sit in my chair
+And filled with despair
+There's no one could be so sad
+With gloom everywhere
+I sit and I stare
+I know that I'll soon go mad
+
+In my solitude
+I'm afraid
+Dear Lord above
+Send back my love",0,in my solitude you haunt me with dreadful ease of days gone by in my solitude you taunt me with memories that never die i sit in my chair and filled with despair there s no one could be so sad with gloom everywhere i sit and i stare i know that i ll soon go mad in my solitude i m afraid dear lord above send back my love,70,Other,-0.8275,157
+Track0012,Track0012,"Sunshine Pop,Baroque Pop,Early Pop/Rock,Contemporary Pop/Rock,Pop/Rock",English,True,44100,30s,30.0,Sunshine Pop,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0012.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0012.txt,"Well, East Coast girls are hip
+I really dig those styles they wear
+And the Southern girls with the way they talk
+They knock me out when I'm down there
+
+The Midwest farmers' daughters really make you feel all right
+And the Northern girls with the way they kiss
+They keep their boyfriends warm at night
+
+I wish they all could be California
+I wish they all could be California
+I wish they all could be California girls
+
+The West Coast has the sunshine
+And the girls all get so tanned
+I dig a French bikini on Hawaiian island dolls
+By a palm tree in the sand
+
+I been all around this great big world
+And I seen all kinds of girls
+Yeah, but I couldn't wait to get back in the states
+Back to the cutest girls in the world
+
+I wish they all could be California
+I wish they all could be California
+I wish they all could be California girls
+
+I wish they all could be California
+(Girls, girls, girls yeah I dig the)
+I wish they all could be California
+(Girls, girls, girls yeah I dig the)
+I wish they all could be California
+(Girls, girls, girls yeah I dig the)
+I wish they all could be California
+(Girls, girls, girls yeah I dig the)",0,well east coast girls are hip i really dig those styles they wear and the southern girls with the way they talk they knock me out when i m down there the midwest farmers daughters really make you feel all right and the northern girls with the way they kiss they keep their boyfriends warm at night i wish they all could be california i wish they all could be california i wish they all could be california girls the west coast has the sunshine and the girls all get so tanned i dig a french bikini on hawaiian island dolls by a palm tree in the sand i been all around this great big world and i seen all kinds of girls yeah but i couldn t wait to get back in the states back to the cutest girls in the world i wish they all could be california i wish they all could be california i wish they all could be california girls i wish they all could be california girls girls girls yeah i dig the i wish they all could be california girls girls girls yeah i dig the i wish they all could be california girls girls girls yeah i dig the i wish they all could be california girls girls girls yeah i dig the,221,Other,0.9947,149
+Track0013,Track0013,,English,True,32000,30s,30.0,Unknown,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0013.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0013.txt,"Yeah, mhm
+
+I can't believe the news today
+Oh, I can't close my eyes and make it go away
+
+How long? How long must we sing this song?
+How long? How long?
+'Cause tonight, we can be as one tonight
+
+Broken bottles under children's feet
+Bodies strewn across the dead end street
+But I won't heed the battle call
+It puts my back up
+Puts my back up against the wall
+
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday
+Alright, let's go
+
+And the battle's just begun
+There's many lost, but tell me, who has won?
+The trench is dug within our hearts
+And mothers, children, brothers, sisters torn apart
+
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday
+
+How long? How long must we sing this song?
+How long? How long?
+'Cause tonight, we can be as one tonight
+
+Sunday, Bloody Sunday (Tonight, tonight)
+Sunday, Bloody Sunday (Tonight, tonight)
+Come get some
+
+Wipe the tears from your eyes
+Wipe your tears away
+Oh, wipe your tears away
+Oh, wipe your tears away
+
+Sunday, Bloody Sunday (Oh, wipe your bloodshot eyes)
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday, oh
+Sunday, Bloody Sunday
+Sunday, Bloody Sunday, oh
+Yeah, let's go
+
+And it's true, we are immune
+When fact is fiction and TV reality
+And today, the millions cry (Sunday, Bloody Sunday)
+We eat and drink while tomorrow, they die (Sunday, Bloody Sunday)
+The real battle just begun (Sunday, Bloody Sunday)
+To claim the victory Jesus won (Sunday, Bloody Sunday)
+On 
+
+Sunday, Bloody Sunday, yeah, yeah
+Sunday, Bloody Sunday",0,yeah mhm i can t believe the news today oh i can t close my eyes and make it go away how long how long must we sing this song how long how long cause tonight we can be as one tonight broken bottles under children s feet bodies strewn across the dead end street but i won t heed the battle call it puts my back up puts my back up against the wall sunday bloody sunday sunday bloody sunday sunday bloody sunday sunday bloody sunday alright let s go and the battle s just begun there s many lost but tell me who has won the trench is dug within our hearts and mothers children brothers sisters torn apart sunday bloody sunday sunday bloody sunday how long how long must we sing this song how long how long cause tonight we can be as one tonight sunday bloody sunday tonight tonight sunday bloody sunday tonight tonight come get some wipe the tears from your eyes wipe your tears away oh wipe your tears away oh wipe your tears away sunday bloody sunday oh wipe your bloodshot eyes sunday bloody sunday sunday bloody sunday sunday bloody sunday oh sunday bloody sunday sunday bloody sunday oh yeah let s go and it s true we are immune when fact is fiction and tv reality and today the millions cry sunday bloody sunday we eat and drink while tomorrow they die sunday bloody sunday the real battle just begun sunday bloody sunday to claim the victory jesus won sunday bloody sunday on sunday bloody sunday yeah yeah sunday bloody sunday,269,Unknown,-0.9979,153
+Track0014,Track0014,"Soft Rock,Early Pop/Rock,Pop/Rock",English,True,32000,30s,30.0,Soft Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0014.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0014.txt,"And I never thought I'd feel this way
+And as far as I'm concerned
+I'm glad I've got the chance to say
+That I do believe I love you
+And if I should ever go away
+Well then close your eyes and try
+To feel the way we do today and then if you can remember
+
+Keep smilin , keep shinin
+Knowing you can always count on me for sure
+That's what friends are for
+For good times and bad times
+I'll be on your side forever more
+That's what friends are for
+
+Well you came and opened me
+And now there's so much more I see
+And so by the way I thank you
+
+Woah, and then for the times when we re apart
+Well then close your eyes and know
+These words are coming from my heart
+And then if you can remember, oh
+
+Keep smilin , keep shinin
+Knowing you can always count on me for sure
+That's what friends are for
+In good times and bad times
+I'll be on your side forever more
+Oh, that's what friends are for
+
+Oh, keep smilin keep shinin
+Knowing you can always count on me for sure
+That's what friends are for
+For good times and bad times
+I'll be on your side forever more
+That's what friends are for
+
+Keep smilin , keep shinin
+Knowing you can always count on me, oh for sure
+ Cause I'll tell ya
+
+That's what friends are for
+
+For good times and for bad times
+
+I'll be on your side forever more
+
+That's what friends are for
+
+Ha-ha that's what friends are for, ha-ha-ha, yeah
+
+I'll need for sure
+
+I will need for sure
+
+I will need for sure
+
+That's what friends are for
+Keep smilin , keep shinin
+",0,and i never thought i d feel this way and as far as i m concerned i m glad i ve got the chance to say that i do believe i love you and if i should ever go away well then close your eyes and try to feel the way we do today and then if you can remember keep smilin keep shinin knowing you can always count on me for sure that s what friends are for for good times and bad times i ll be on your side forever more that s what friends are for well you came and opened me and now there s so much more i see and so by the way i thank you woah and then for the times when we re apart well then close your eyes and know these words are coming from my heart and then if you can remember oh keep smilin keep shinin knowing you can always count on me for sure that s what friends are for in good times and bad times i ll be on your side forever more oh that s what friends are for oh keep smilin keep shinin knowing you can always count on me for sure that s what friends are for for good times and bad times i ll be on your side forever more that s what friends are for keep smilin keep shinin knowing you can always count on me oh for sure cause i ll tell ya that s what friends are for for good times and for bad times i ll be on your side forever more that s what friends are for ha ha that s what friends are for ha ha ha yeah i ll need for sure i will need for sure i will need for sure that s what friends are for keep smilin keep shinin,316,Other,0.9966,144
+Track0015,Track0015,,English,True,32000,30s,30.0,Unknown,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0015.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0015.txt,"Roses are red, violets are blue 
+Believe me, I love you 
+Let's not be apart 
+'Cause you're the rose of my heart 
+And sweet rose, you are my queen 
+
+You're my Miss Jamaica 
+My Miss Jamaica 
+You're my Miss Jamaica 
+I'm crowning you myself 
+
+Although you may not have such a fabulous shape 
+To suit the rest of the world 
+But you do suit me and that's all I want to know 
+I need not know nothing more
+
+You're my Miss Jamaica 
+My Miss Jamaica 
+You're my Miss Jamaica 
+I'm crowning you myself 
+
+Although you may not have such a fabulous shape 
+To suit the rest of the world 
+But you do suit me and that's all I want to know 
+I need not know nothing more
+
+You're my Miss Jamaica 
+My Miss Jamaica 
+You're my Miss Jamaica 
+I'm crowning you myself
+ ",0,roses are red violets are blue believe me i love you let s not be apart cause you re the rose of my heart and sweet rose you are my queen you re my miss jamaica my miss jamaica you re my miss jamaica i m crowning you myself although you may not have such a fabulous shape to suit the rest of the world but you do suit me and that s all i want to know i need not know nothing more you re my miss jamaica my miss jamaica you re my miss jamaica i m crowning you myself although you may not have such a fabulous shape to suit the rest of the world but you do suit me and that s all i want to know i need not know nothing more you re my miss jamaica my miss jamaica you re my miss jamaica i m crowning you myself,155,Unknown,-0.8538,153
+Track0016,Track0016,"Alternative Metal,Pop/Rock,Heavy Metal",English,True,22050,30s,30.0,Alternative Metal,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0016.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0016.txt,"Cut my life into pieces
+This is my last resort
+Suffocation
+No breathing
+Don't give a fuck if I cut my arm, bleeding
+
+This is my last resort
+
+Cut my life into pieces
+I've reached my last resort
+Suffocation, no breathing
+Don't give a fuck if I cut my arm, bleeding
+Do you even care if I die bleeding?
+Would it be wrong?, would it be right?
+If I took my life tonight
+Chances are that I might
+Mutilation outta sight
+And I'm contemplating suicide
+
+'Cause I'm losing my sight
+Losing my mind 
+Wish somebody would tell me I'm fine
+Losing my sight 
+Losing my mind 
+Wish somebody would tell me I'm fine
+
+I never realized I was spread too thin
+Till it was too late 
+And I was empty within
+Hungry!
+Feeding on chaos
+And living in sin
+Downward spiral where do I begin?
+It all started when I lost my mother
+No love for myself
+And no love for another.
+Searching to find a love up on a higher level
+Finding nothing but questions and devils
+
+'Cause I'm losing my sight
+Losing my mind 
+Wish somebody would tell me I'm fine
+Losing my sight 
+Losing my mind
+Wish somebody would tell me I'm fine
+Nothing's alright
+Nothing is fine
+I'm running and I'm crying
+I'm crying
+I'm crying
+I'm crying
+I'm crying
+
+I can't go on living this way
+
+Cut my life into pieces
+This is my last resort
+Suffocation
+No breathing
+Don't give a fuck if I cut my arm, bleeding!
+Would it be wrong?
+Would it be right?
+If I took my life tonight
+Chances are that I might
+Mutilation outta sight
+And I'm contemplating suicide
+
+'Cause I'm losing my sight
+Losing my mind
+Wish somebody would tell me I'm fine
+Losing my sight 
+Losing my mind 
+Wish somebody would tell me I'm fine
+Nothing's alright
+Nothing is fine
+I'm running and I'm crying
+
+I can't go on living this way
+Can't go on
+Living this way
+Nothing's alright 
+",0,cut my life into pieces this is my last resort suffocation no breathing don t give a fuck if i cut my arm bleeding this is my last resort cut my life into pieces i ve reached my last resort suffocation no breathing don t give a fuck if i cut my arm bleeding do you even care if i die bleeding would it be wrong would it be right if i took my life tonight chances are that i might mutilation outta sight and i m contemplating suicide cause i m losing my sight losing my mind wish somebody would tell me i m fine losing my sight losing my mind wish somebody would tell me i m fine i never realized i was spread too thin till it was too late and i was empty within hungry feeding on chaos and living in sin downward spiral where do i begin it all started when i lost my mother no love for myself and no love for another searching to find a love up on a higher level finding nothing but questions and devils cause i m losing my sight losing my mind wish somebody would tell me i m fine losing my sight losing my mind wish somebody would tell me i m fine nothing s alright nothing is fine i m running and i m crying i m crying i m crying i m crying i m crying i can t go on living this way cut my life into pieces this is my last resort suffocation no breathing don t give a fuck if i cut my arm bleeding would it be wrong would it be right if i took my life tonight chances are that i might mutilation outta sight and i m contemplating suicide cause i m losing my sight losing my mind wish somebody would tell me i m fine losing my sight losing my mind wish somebody would tell me i m fine nothing s alright nothing is fine i m running and i m crying i can t go on living this way can t go on living this way nothing s alright,362,Other,-0.9974,8
+Track0017,Track0017,"R&B,Urban",English,True,32000,30s,30.0,R&B,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0017.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0017.txt,"I'd wash the sand off the shore
+Give you the world if it was mine
+Blow you right to my door
+Feels fine
+
+Feels like
+You're mine
+Feels right
+So fine
+I'm yours
+You're mine
+Like paradise
+
+I'd give you the world if it was mine
+Feels fine
+
+Feels like
+You're mine
+Feels right
+So fine
+I'm yours
+You're mine
+Like paradise
+
+I'd wash the sand off the shore
+Give you the world if it was mine
+Blow you right to my door
+Feels fine
+
+Feels like
+You're mine
+Feels right
+So fine
+I'm yours
+You're mine
+Like paradise
+
+Oooh what a life
+Oooh what a life
+Oooh what a life
+Oooh what a life
+
+I want to share my life
+want to share my life with you
+want to share my life
+
+I want to share my life
+want to share my life with you
+want to share my life
+
+Oooh what a life
+Like paradise
+ ",0,i d wash the sand off the shore give you the world if it was mine blow you right to my door feels fine feels like you re mine feels right so fine i m yours you re mine like paradise i d give you the world if it was mine feels fine feels like you re mine feels right so fine i m yours you re mine like paradise i d wash the sand off the shore give you the world if it was mine blow you right to my door feels fine feels like you re mine feels right so fine i m yours you re mine like paradise oooh what a life oooh what a life oooh what a life oooh what a life i want to share my life want to share my life with you want to share my life i want to share my life want to share my life with you want to share my life oooh what a life like paradise,169,R&B,0.9946,129
+Track0018,Track0018,"East Coast Rap,Rap,Hardcore Rap",English,True,44100,30s,30.0,East Coast Rap,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0018.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0018.txt,"Hey! c'mon!
+But they don't hear me though
+But they don't hear me though,
+But they don't, they don't, they don't, they don't
+
+I got blood on my hands and there's no remorse
+And got blood on my dick cause I fucked a corpse (c'mon!)
+I'm a nasty nigga, when you pass me nigga look me in my eyes (what!)
+Tell me to my fucking face that you ready to die (c'mon!)
+You be a dead motherfucker, red motherfucker
+Don't be stupid, you heard what I said motherfucker
+Who shot you? aww nigga, like you don't know (woo!)
+Sticking you for yo' dough while I'm fucking yo' broke ho (what!)
+Yo! don't you get the picture? niggas can't touch me (uhh!)
+Cause I don't give a fuck g, I'll get you touched b
+I got choice, to rip my slug or take apart a door
+And enough crazy niggas behind me to start a war (c'mon!)
+So what you want nigga? help, cause youse about to rest (uh!)
+When I'm fed, red cross couldn't clean up the mess
+And a vest will do nothing but make you look a little thicker (yea!)
+Cause in the dark, you ain't nothing but a lil' nigga (what!)
+And if you'd been thinking about that shit you did
+You wouldn'ta brought the joint, wit you kid,
+Now I'ma have to get you kid, and split your wig, wit the machete (what!)
+I bring beef to niggas, and string em out, like spaghetti (c'mon!)
+You ain't ready, nor can you stand how I'm bringin it (uh!)
+I'm givin it is how I'm livin it so I'm swingin it (uh!)
+Red dot on your head, cause youse in mid range
+Red dot on your chest, opens up your rib cage
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+Now if your heart was as big as your mouth, you'd be real
+But it's not, so I know if you get knocked, you'll squeal
+Like a bitch, cause you is a bitch and always been a bitch (oh, oh, ohh!)
+And you know how niggas do a bitch we run up in a bitch (ohh!)
+Put something in a bitch, nigga do you know me, nigga do you owe me? (uh-huh)
+Figured you could blow me? well I'ma let this trigger fill you homey
+Y'all niggas gots to be smoking something thinking you chokin somethin (uhhh)
+Fucking around wit me you'll be a broken something (woo!)
+I'm out for 'blood' with the 'crips' at war
+How much shit could you talk wit your lips on the floor?
+Pussy niggas make me itch, so I scratch, youse a bitch (uh, uh, uhh)
+So I snatch up your face, fake-ass pencil I scratch you (uhh, uhh, c'mon!)
+Yeah there was a time, when I would of jumped up and choked this nigga
+(but now!) but now I'm on some shit like, ""yo, smoke this nigga!"" (uh-huh!)
+I'm bout to find out how much guts you got before I spill em
+Somebody come and get this motherfucker before I kill him (please!)
+Fresh out the asylum, I'm whyling
+Y'all niggas know the phone numbers for help you best to dial em (ay!)
+Nine-one-one, emergency, the urgency
+Will have witnesses seeing what the surgeon see (woo!)
+How far you gon' get, wit your dome split fool!
+I catch your man slipping cause he think his shit cool (c'mon)
+But it ain't, so I paint the walls with his blood (uh, uh, uh)
+Another dick in the mud, nigga what!!
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+(c'mon!)
+Hey yo you know who this is for
+They let the dogs in the door (c'mon c'mon, yeah)
+Hey yo you know who this is for.. (c'mon)
+They let the dogs in the door (yeah yeah)
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+I just love when a nigga bring his whole crew
+It's just a bigger piece of cake for me to chew a hole through
+
+I just love 
+",0,hey c mon but they don t hear me though but they don t hear me though but they don t they don t they don t they don t i got blood on my hands and there s no remorse and got blood on my dick cause i fucked a corpse c mon i m a nasty nigga when you pass me nigga look me in my eyes what tell me to my fucking face that you ready to die c mon you be a dead motherfucker red motherfucker don t be stupid you heard what i said motherfucker who shot you aww nigga like you don t know woo sticking you for yo dough while i m fucking yo broke ho what yo don t you get the picture niggas can t touch me uhh cause i don t give a fuck g i ll get you touched b i got choice to rip my slug or take apart a door and enough crazy niggas behind me to start a war c mon so what you want nigga help cause youse about to rest uh when i m fed red cross couldn t clean up the mess and a vest will do nothing but make you look a little thicker yea cause in the dark you ain t nothing but a lil nigga what and if you d been thinking about that shit you did you wouldn ta brought the joint wit you kid now i ma have to get you kid and split your wig wit the machete what i bring beef to niggas and string em out like spaghetti c mon you ain t ready nor can you stand how i m bringin it uh i m givin it is how i m livin it so i m swingin it uh red dot on your head cause youse in mid range red dot on your chest opens up your rib cage i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through now if your heart was as big as your mouth you d be real but it s not so i know if you get knocked you ll squeal like a bitch cause you is a bitch and always been a bitch oh oh ohh and you know how niggas do a bitch we run up in a bitch ohh put something in a bitch nigga do you know me nigga do you owe me uh huh figured you could blow me well i ma let this trigger fill you homey y all niggas gots to be smoking something thinking you chokin somethin uhhh fucking around wit me you ll be a broken something woo i m out for blood with the crips at war how much shit could you talk wit your lips on the floor pussy niggas make me itch so i scratch youse a bitch uh uh uhh so i snatch up your face fake ass pencil i scratch you uhh uhh c mon yeah there was a time when i would of jumped up and choked this nigga but now but now i m on some shit like yo smoke this nigga uh huh i m bout to find out how much guts you got before i spill em somebody come and get this motherfucker before i kill him please fresh out the asylum i m whyling y all niggas know the phone numbers for help you best to dial em ay nine one one emergency the urgency will have witnesses seeing what the surgeon see woo how far you gon get wit your dome split fool i catch your man slipping cause he think his shit cool c mon but it ain t so i paint the walls with his blood uh uh uh another dick in the mud nigga what i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through c mon hey yo you know who this is for they let the dogs in the door c mon c mon yeah hey yo you know who this is for c mon they let the dogs in the door yeah yeah i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through i just love when a nigga bring his whole crew it s just a bigger piece of cake for me to chew a hole through i just love,849,Other,-0.9986,55
+Track0019,Track0019,"Industrial Metal,Heavy Metal,Alternative Metal",English,True,32000,30s,30.0,Industrial Metal,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0019.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0019.txt,"For everything you do
+I'd like to swallow you
+And everyday I'm gonna blame you
+And even if you justify
+Every fucking bullshit lie
+It only makes me want to break you
+
+You pull me down
+And you crucify my name
+You make me insane
+It's broken now
+Don't ever look my way
+Don't even think I'm playin'
+
+'Cause I fucking hate you
+You're such a liar
+And I'd love to hang you
+You're all the same to me
+
+When you repeatedly
+Take advantage of me
+The only thought I get of you sickens me
+Everybody knows you're fake
+You're everything I fucking hate
+And I'm everything that you could never be
+
+You pull me down
+And you crucify my name
+You make me insane
+It's broken now
+Don't ever look my way
+Don't even think I'm playin'
+
+'Cause I fucking hate you
+You're such a liar
+And I'd love to hang you
+You're all the same to me
+I fucking hate you
+You're such a liar
+And I'd love to hang you
+You're all the same to me
+(Fuck you)
+(Fuck you)
+(Fuck you)
+(Fuck you)
+
+You pull me down
+And you crucify my name
+You make me insane
+It's broken now
+Don't ever look my way
+Don't even think I'm playin'
+
+'Cause I fucking hate you
+You're such a liar
+And I'd love to hang you
+You're all the same to me
+And I fucking hate you
+You're such a liar
+And I'd love to hang you
+You're all the same to me
+Fuck you (fuck you)
+Fuck you (fuck you)
+Fuck you (fuck you)
+Fuck you (fuck you)",0,for everything you do i d like to swallow you and everyday i m gonna blame you and even if you justify every fucking bullshit lie it only makes me want to break you you pull me down and you crucify my name you make me insane it s broken now don t ever look my way don t even think i m playin cause i fucking hate you you re such a liar and i d love to hang you you re all the same to me when you repeatedly take advantage of me the only thought i get of you sickens me everybody knows you re fake you re everything i fucking hate and i m everything that you could never be you pull me down and you crucify my name you make me insane it s broken now don t ever look my way don t even think i m playin cause i fucking hate you you re such a liar and i d love to hang you you re all the same to me i fucking hate you you re such a liar and i d love to hang you you re all the same to me fuck you fuck you fuck you fuck you you pull me down and you crucify my name you make me insane it s broken now don t ever look my way don t even think i m playin cause i fucking hate you you re such a liar and i d love to hang you you re all the same to me and i fucking hate you you re such a liar and i d love to hang you you re all the same to me fuck you fuck you fuck you fuck you fuck you fuck you fuck you fuck you,303,Other,-0.998,103
+Track0020,Track0020,"Album Rock,Adult Contemporary,Pop/Rock,Soft Rock,Contemporary Pop/Rock",English,True,32000,30s,30.0,Album Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0020.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0020.txt,"Would you know my name 
+if I saw you in heaven
+Would it be the same 
+if I saw you in heaven
+I must be strong 
+and carry on,
+Cause I know 
+I don't belong 
+here in heaven.
+
+Would you hold my hand 
+If I saw you in heaven
+Would you help me stand 
+if I saw you in heaven
+I'll find my way 
+through night and day,
+Cause I know 
+I just can't stay 
+here in heaven.
+
+Time can bring you down, 
+time can bend your knees.
+Time can break your heart, 
+have you begging please, 
+begging please.
+
+Beyond the door 
+there's peace I'm sure,
+And I know there'll be no more 
+tears in heaven.
+
+Would you know my name 
+if I saw you in heaven?
+Would it be the same 
+if I saw you in heaven?
+I must be strong 
+and carry on,
+Cause I know 
+I don't belong 
+here in heaven.
+Cause I know 
+I don't belong 
+here in heaven
+",0,would you know my name if i saw you in heaven would it be the same if i saw you in heaven i must be strong and carry on cause i know i don t belong here in heaven would you hold my hand if i saw you in heaven would you help me stand if i saw you in heaven i ll find my way through night and day cause i know i just can t stay here in heaven time can bring you down time can bend your knees time can break your heart have you begging please begging please beyond the door there s peace i m sure and i know there ll be no more tears in heaven would you know my name if i saw you in heaven would it be the same if i saw you in heaven i must be strong and carry on cause i know i don t belong here in heaven cause i know i don t belong here in heaven,171,Other,0.9948,6
+Track0021,Track0021,"Rock & Roll,Pop/Rock",English,True,32000,30s,30.0,Rock & Roll,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0021.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0021.txt,"I'm dreaming of a White Christmas
+Just like the ones I used to know
+Where the tree tops glisten, and children listen
+To hear sleigh bells in the snow
+
+I'm dreaming of a White Christmas
+With every Christmas card I write
+May your days be merry and bright
+And may all your Christmas' be white
+
+I'm dreaming of a White Christmas
+With every Christmas card I write
+May your days be merry and bright
+And may all your Christmas' be white
+",0,i m dreaming of a white christmas just like the ones i used to know where the tree tops glisten and children listen to hear sleigh bells in the snow i m dreaming of a white christmas with every christmas card i write may your days be merry and bright and may all your christmas be white i m dreaming of a white christmas with every christmas card i write may your days be merry and bright and may all your christmas be white,84,Other,0.9559,137
+Track0022,Track0022,"New Age,Celtic New Age,Adult Alternative,International,Celtic,Contemporary Celtic",English,True,44100,30s,30.0,New Age,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0022.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0022.txt,"May it be an evening star
+Shines down upon you
+May it be when darkness falls
+Your heart will be true
+You walk a lonely road
+Oh! How far you are from home
+
+Mornie utulie (Darkness has come)
+Believe and you will find your way
+Mornie alantie (Darkness has fallen)
+A promise lives within you now
+
+May it be the shadow's call
+Will fly away
+May it be you journey on
+To light the day
+When the night is overcome
+You may rise to find the sun
+
+Mornie utulie (Darkness has come)
+Believe and you will find your way
+
+Mornie alantie (Darkness has fallen)
+A promise lives within you now
+
+A promise lives within you now 
+",0,may it be an evening star shines down upon you may it be when darkness falls your heart will be true you walk a lonely road oh how far you are from home mornie utulie darkness has come believe and you will find your way mornie alantie darkness has fallen a promise lives within you now may it be the shadow s call will fly away may it be you journey on to light the day when the night is overcome you may rise to find the sun mornie utulie darkness has come believe and you will find your way mornie alantie darkness has fallen a promise lives within you now a promise lives within you now,117,Other,-0.7003,115
+Track0023,Track0023,"Heavy Metal,Goth Metal,Doom Metal,Pop/Rock",English,True,44100,30s,30.0,Heavy Metal,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0023.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0023.txt,"its been a long cold winter without you
+i've been crying on the inside over you
+just slipped through my fingers as life turned away
+its been a long cold winter since that day
+
+its hard to find
+hard to find
+hard to find the strength now but i try
+and I don't want to
+don't want to
+don't want to speak now
+of what's gone by
+Cos no matter what i say
+no matter what i do
+i cant change what happened
+No matter what i say
+no matter what i do
+i cant change what happened
+
+You just slipped through my fingers
+and i feel so afraid
+You just slipped through my fingers
+and i have paid
+
+Cos no matter what i say
+no matter what i do
+i cant change what happened
+No matter what i say
+no matter what i do
+i cant change what happened
+no no I can't change
+
+just slipped through my fingers
+and i feel so afraid
+You just slipped through my fingers
+and i have paid
+",0,its been a long cold winter without you i ve been crying on the inside over you just slipped through my fingers as life turned away its been a long cold winter since that day its hard to find hard to find hard to find the strength now but i try and i don t want to don t want to don t want to speak now of what s gone by cos no matter what i say no matter what i do i cant change what happened no matter what i say no matter what i do i cant change what happened you just slipped through my fingers and i feel so afraid you just slipped through my fingers and i have paid cos no matter what i say no matter what i do i cant change what happened no matter what i say no matter what i do i cant change what happened no no i can t change just slipped through my fingers and i feel so afraid you just slipped through my fingers and i have paid,181,Other,-0.9719,76
+Track0024,Track0024,"Neo-Prog,Prog-Rock,Heavy Metal,Hard Rock,Progressive Metal,Pop/Rock",English,True,44100,30s,30.0,Neo-Prog,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0024.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0024.txt,"Why, tell me the reasons why
+Try, still I don't understand
+Will I ever feel this again
+Blue sky, I'll meet you in the end
+Free them, free the memories of you
+Free me, and rest 'til I'm with you
+
+A day like today
+My whole world has been changed
+Nothing you say
+Will help ease my pain
+
+Turn, I'll turn this slowly round
+Burn, burn to feel alive again
+She, she'd want me to move one
+See me, this place I still belong
+Give chase, to find more than I have found
+And face, this time now on my own
+
+Days disappear
+And my world keeps changing
+I feel you here
+And it keeps me sane
+
+So I'm moving on
+I'll never forget
+As you lay there and watched me
+Accepting the end
+I knew you were scared
+You were strong I was trying
+I gave you my hand
+I said it's okay letting go time to leave here
+And I'll carry on
+The best that I can without you here beside me
+Let him come and take you home 
+",0,why tell me the reasons why try still i don t understand will i ever feel this again blue sky i ll meet you in the end free them free the memories of you free me and rest til i m with you a day like today my whole world has been changed nothing you say will help ease my pain turn i ll turn this slowly round burn burn to feel alive again she she d want me to move one see me this place i still belong give chase to find more than i have found and face this time now on my own days disappear and my world keeps changing i feel you here and it keeps me sane so i m moving on i ll never forget as you lay there and watched me accepting the end i knew you were scared you were strong i was trying i gave you my hand i said it s okay letting go time to leave here and i ll carry on the best that i can without you here beside me let him come and take you home,190,Other,0.98,114
+Track0025,Track0025,"Post-Punk,Alternative/Indie Rock,Pop/Rock",English,True,44100,30s,30.0,Post-Punk,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0025.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0025.txt,"Procession moves on, the shouting is over,
+Praise to the glory of loved ones now gone.
+Talking aloud as they sit round their tables,
+Scattering flowers washed down by the rain.
+
+Stood by the gate at the foot of the garden,
+Watching them pass like clouds in the sky,
+Try to cry out in the heat of the moment,
+Possessed by a fury that burns from inside.
+
+Cry like a child, though these years make me older,
+With children my time is so wastefully spent,
+A burden to keep, though their inner communion,
+Accept like a curse an unlucky deal.
+
+Played by the gate at the foot of the garden,
+My view stretches out from the fence to the wall,
+No words could explain, no actions determine,
+Just watching the trees and the leaves as they fall. 
+",0,procession moves on the shouting is over praise to the glory of loved ones now gone talking aloud as they sit round their tables scattering flowers washed down by the rain stood by the gate at the foot of the garden watching them pass like clouds in the sky try to cry out in the heat of the moment possessed by a fury that burns from inside cry like a child though these years make me older with children my time is so wastefully spent a burden to keep though their inner communion accept like a curse an unlucky deal played by the gate at the foot of the garden my view stretches out from the fence to the wall no words could explain no actions determine just watching the trees and the leaves as they fall,137,Other,0.3687,125
+Track0026,Track0026,"Disco,R&B,Swedish Pop/Rock,Euro-Pop,Contemporary Pop/Rock,Pop/Rock",English,True,32000,30s,30.0,Disco,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0026.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0026.txt,"You can dance, you can jive
+Having the time of your life
+See that girl, watch that scene
+Diggin' the dancing queen
+
+Friday night and the lights are low
+Looking out for a place to go
+Where they play the right music, getting in the swing
+You come to look for a king
+Anybody could be that guy
+Night is young and the music's high
+With a bit of rock music, everything is fine
+You're in the mood for a dance
+And when you get the chance
+
+You are the dancing queen
+Young and sweet, only seventeen
+Dancing queen
+Feel the beat from the tambourine, oh yeah
+You can dance, you can jive
+Having the time of your life
+See that girl, watch that scene
+Diggin' the dancing queen
+
+You're a teaser, you turn 'em on
+Leave 'em burning and then you're gone
+Looking out for another, anyone will do
+You're in the mood for a dance
+And when you get the chance
+
+You are the dancing queen
+Young and sweet, only seventeen
+Dancing queen
+Feel the beat from the tambourine, oh yeah
+You can dance, you can jive
+Having the time of your life
+See that girl, watch that scene
+Diggin' the dancing queen
+Diggin' the dancing queen",0,you can dance you can jive having the time of your life see that girl watch that scene diggin the dancing queen friday night and the lights are low looking out for a place to go where they play the right music getting in the swing you come to look for a king anybody could be that guy night is young and the music s high with a bit of rock music everything is fine you re in the mood for a dance and when you get the chance you are the dancing queen young and sweet only seventeen dancing queen feel the beat from the tambourine oh yeah you can dance you can jive having the time of your life see that girl watch that scene diggin the dancing queen you re a teaser you turn em on leave em burning and then you re gone looking out for another anyone will do you re in the mood for a dance and when you get the chance you are the dancing queen young and sweet only seventeen dancing queen feel the beat from the tambourine oh yeah you can dance you can jive having the time of your life see that girl watch that scene diggin the dancing queen diggin the dancing queen,214,Disco,0.9062,52
+Track0027,Track0027,"Rock & Roll,Pop/Rock,Early Pop/Rock,Contemporary Pop/Rock",English,True,22050,30s,30.0,Rock & Roll,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0027.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0027.txt,"Do you want to dance and hold my hand?
+Tell me baby I'm your lover man
+OH baby, do you want to dance?
+
+Do you do you do you do you want to dance
+Do you do you do you do you want to dance
+Do you do you do you do you want to dance
+
+Well do you want to dance under the moonlight?
+Squeeze me baby all through the night
+Oh baby, do you want to dance?
+
+Do you do you do you do you want to dance
+Do you do you do you do you want to dance
+Do you do you do you do you want to dance
+
+Well do you want to dance under the moonlight?
+Squeeze me baby all through the night
+Oh baby, do you want to dance
+",0,do you want to dance and hold my hand tell me baby i m your lover man oh baby do you want to dance do you do you do you do you want to dance do you do you do you do you want to dance do you do you do you do you want to dance well do you want to dance under the moonlight squeeze me baby all through the night oh baby do you want to dance do you do you do you do you want to dance do you do you do you do you want to dance do you do you do you do you want to dance well do you want to dance under the moonlight squeeze me baby all through the night oh baby do you want to dance,136,Other,0.9413,137
+Track0028,Track0028,"Contemporary R&B,R&B",English,True,22050,30s,30.0,Contemporary R&B,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0028.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0028.txt,"Tired of living like my days are bad
+When I open up my eyes, I'm glad
+And I can't complain 'bout yesterday
+Cuz today's a brand new day
+
+Comb my hair and though some like it wrong
+Jump in my ride because it's on
+And I'm gone, I'm gone
+
+I woke up this morning
+Opened up my eyes and prayed, Lord
+Cuz it's a beautiful day
+No matter what nobody say
+
+Even though it's cloudy 
+I can see the sun rays
+Oh, cuz it's a beautiful day
+No matter what nobody say
+Cuz it's a beautiful day, a beautiful day
+
+Life just can't get no better than this
+Mother Nature's given us a kiss
+Cuz tomorrow I'm glad I didn't miss
+Let's take advantage of days like this
+When the night time does finally hit
+There'll be no reason for guns
+It'll be fun, fun, fun, fun
+
+I woke up this morning
+Opened up my eyes and prayed, Lord
+Cuz it's a beautiful day
+No matter what nobody say
+
+Everything is good because I'm living and I'm healthy
+I'm not too concerned 'bout being poor or being wealthy
+I feel really good about this blessing given to me
+Nothing in this world could ever take all my joy from me
+
+It's beautiful, it's beautiful
+It's beautiful, it's beautiful
+It's beautiful
+
+A beautiful day, a beautiful day
+A beautiful day, a beautiful day
+
+I woke up this morning
+Opened up my eyes and prayed, Lord
+Cuz it's a beautiful day
+No matter what nobody say
+
+I don't have a complain in the world
+I am doing so good 
+Without, without, without the money
+Without, without, without the stress
+Without, without, without the people, oh yeah
+
+I woke up this morning
+Opened up my eyes and prayed, Lord
+Cuz it's a beautiful day
+No matter what nobody say
+",0,tired of living like my days are bad when i open up my eyes i m glad and i can t complain bout yesterday cuz today s a brand new day comb my hair and though some like it wrong jump in my ride because it s on and i m gone i m gone i woke up this morning opened up my eyes and prayed lord cuz it s a beautiful day no matter what nobody say even though it s cloudy i can see the sun rays oh cuz it s a beautiful day no matter what nobody say cuz it s a beautiful day a beautiful day life just can t get no better than this mother nature s given us a kiss cuz tomorrow i m glad i didn t miss let s take advantage of days like this when the night time does finally hit there ll be no reason for guns it ll be fun fun fun fun i woke up this morning opened up my eyes and prayed lord cuz it s a beautiful day no matter what nobody say everything is good because i m living and i m healthy i m not too concerned bout being poor or being wealthy i feel really good about this blessing given to me nothing in this world could ever take all my joy from me it s beautiful it s beautiful it s beautiful it s beautiful it s beautiful a beautiful day a beautiful day a beautiful day a beautiful day i woke up this morning opened up my eyes and prayed lord cuz it s a beautiful day no matter what nobody say i don t have a complain in the world i am doing so good without without without the money without without without the stress without without without the people oh yeah i woke up this morning opened up my eyes and prayed lord cuz it s a beautiful day no matter what nobody say,335,Other,0.9981,42
+Track0029,Track0029,"Traditional Country,Country",English,True,44100,30s,30.0,Traditional Country,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0029.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0029.txt,"I've hurt myself today
+To see if I still feel.
+I focus on the pain,
+The only thing thats real.
+
+The needle tears a hole
+The old familiar sting,
+Try to kill it all away,
+But I remember everything.
+
+What have I become,
+My sweetest friend?
+Everyone I know,
+Goes away in the end,
+
+And you could have it all:
+My empire of dirt,
+I will let you down,
+I will make you hurt.
+
+I wear this crown of thorns
+Upon my liars chair:
+Full of broken thoughts,
+I cannot repair.
+
+Beneath the stains of time,
+The feelings dissapear.
+You are someone else,
+I am still right here.
+
+What have I become,
+My sweetest friend?
+Everyone I know,
+Goes away in the end,
+
+And you could have it all:
+My empire of dirt.
+I will let you down,
+I will make you hurt.
+
+If I could start again,
+A million miles away,
+I will keep myself,
+I would find a way.
+",0,i ve hurt myself today to see if i still feel i focus on the pain the only thing thats real the needle tears a hole the old familiar sting try to kill it all away but i remember everything what have i become my sweetest friend everyone i know goes away in the end and you could have it all my empire of dirt i will let you down i will make you hurt i wear this crown of thorns upon my liars chair full of broken thoughts i cannot repair beneath the stains of time the feelings dissapear you are someone else i am still right here what have i become my sweetest friend everyone i know goes away in the end and you could have it all my empire of dirt i will let you down i will make you hurt if i could start again a million miles away i will keep myself i would find a way,162,Other,-0.9726,150
+Track0031,Track0031,"Adult Alternative Pop/Rock,Alternative/Indie Rock,Pop/Rock,Alternative Pop/Rock,College Rock",English,True,44100,30s,30.0,Adult Alternative Pop/Rock,/content/drive/MyDrive/DATASET(CSE425)/AUDIO/Track0031.mp3,/content/drive/MyDrive/DATASET(CSE425)/LYRIC/Track0031.txt,"When your day is long and the night
+The night is yours alone
+if you're sure you've had enough of this life
+Well hang on
+Don't let yourself go, 'cause everybody cries
+and everybody hurts, sometimes ...
+
+Sometimes everything is wrong,
+Now it's time to sing along
+When your day is night alone (hold on, hold on)
+If you feel like letting go (hold on)
+when you think you've had too much of this life
+Well hang on
+
+'Cause everybody hurts
+Take comfort in your friends
+Everybody hurts
+Don't throw your hands, oh no
+Don't throw your hands
+If you feel like you're alone
+no, no, no, you're not alone
+
+If you're on your own in this life
+The days and nights are long
+When you think you've had too much
+of this life, to hang on
+
+Well everybody hurts,
+sometimes, everybody cries,
+And everybody hurts ...
+sometimes
+But everybody hurts sometimes
+So hold on, hold on, hold on, hold on, hold on,
+hold on, hold on, hold on, hold on, hold on
+
+Everybody hurts
+You're not alone
+",0,when your day is long and the night the night is yours alone if you re sure you ve had enough of this life well hang on don t let yourself go cause everybody cries and everybody hurts sometimes sometimes everything is wrong now it s time to sing along when your day is night alone hold on hold on if you feel like letting go hold on when you think you ve had too much of this life well hang on cause everybody hurts take comfort in your friends everybody hurts don t throw your hands oh no don t throw your hands if you feel like you re alone no no no you re not alone if you re on your own in this life the days and nights are long when you think you ve had too much of this life to hang on well everybody hurts sometimes everybody cries and everybody hurts sometimes but everybody hurts sometimes so hold on hold on hold on hold on hold on hold on hold on hold on hold on hold on everybody hurts you re not alone,188,Other,-0.9666,4

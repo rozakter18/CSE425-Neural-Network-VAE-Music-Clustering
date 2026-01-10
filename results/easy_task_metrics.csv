@@ -1,0 +1,3 @@
+method,k,n_clusters,n_noise_points,frac_assigned,silhouette,calinski_harabasz,davies_bouldin
+VAE+K-Means,9,9,0,1.0,0.16859441995620728,343.96558359186827,1.6057214232485708
+PCA+K-Means,9,9,0,1.0,0.10655750334262848,336.44555592948836,2.141729566313421
